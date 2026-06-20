@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 13.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 14948)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Calque_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="294px" height="265.018px" viewBox="0 0 294 265.018" enable-background="new 0 0 294 265.018" xml:space="preserve">
+<rect x="6.5" y="6.5" fill="#FFFFFF" stroke="#000000" width="56.5" height="42"/>
+<rect x="231.25" y="6.5" fill="#FFFFFF" stroke="#000000" width="56.5" height="42"/>
+<ellipse fill="#FFFFFF" stroke="#000000" cx="287.75" cy="27.25" rx="5.75" ry="20.75"/>
+<ellipse fill="#FFFFFF" stroke="#000000" cx="6.25" cy="27.25" rx="5.75" ry="20.75"/>
+<path fill="#FFFFFF" stroke="#000000" d="M231,253.022c0,0,2.5,10.979-79.5,11.478c-89,0.542-89-11.478-89-11.478V6.5H231V253.022z"
+	/>
+<ellipse fill="#FFFFFF" stroke="#000000" cx="150.75" cy="6.25" rx="28.25" ry="5.75"/>
+<line fill="none" stroke="#000000" stroke-width="5" x1="6" y1="28" x2="287" y2="28"/>
+<line fill="none" stroke="#000000" stroke-width="5" x1="150.5" y1="30.25" x2="150.5" y2="245.5"/>
+</svg>
